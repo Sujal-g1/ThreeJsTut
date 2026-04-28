@@ -1,0 +1,10 @@
+setting up vite
+
+orbit controls -> controlling with mouse
+studio lights
+materials
+texture
+lil-gui
+lights
+
+adding 3d models
