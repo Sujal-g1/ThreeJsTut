@@ -5,11 +5,42 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>main</title>
+   
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/style.css">
   </head>
   <body>
-  
-    <canvas id='canvas'></canvas>
-    
+    <div class="topbar-navbar">
+      <nav class="navbar-menu">
+        <a href="#" class="navbar-menu-link">GAMING</a>
+        <a href="#" class="navbar-menu-link">NEWS</a>
+        <a href="#" class="navbar-menu-link">COMMUNITY</a>
+        <a href="#" class="navbar-menu-link">SHOP</a>
+        <a href="#" class="navbar-menu-link">SUPPORT</a>
+      </nav>
+    </div>
+    <div class="main">
+      <div class="main-content-wrapper">
+        <canvas id='canvas'></canvas>
+        <img
+          src="./src/assets/cyber.png"
+          alt="cyber"
+          class="cyber-image"
+        >
+      </div>
+    </div>
+    <script type="module">
+      // Responsive resizing for renderer
+      function resizeCanvasAndRenderer() {
+        const canvas = document.getElementById('canvas');
+        // NOTE: canvas resizing for THREE.js is handled in JS source, but
+        //       here we ensure the DOM sizing is always correct.
+        canvas.style.width = window.innerWidth + 'px';
+        canvas.style.height = window.innerHeight + 'px';
+      }
+      window.addEventListener('resize', resizeCanvasAndRenderer);
+      window.addEventListener('DOMContentLoaded', resizeCanvasAndRenderer);
+    </script>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
